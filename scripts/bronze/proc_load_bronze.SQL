@@ -36,7 +36,8 @@ Notes:
     - Transaction handling prevents partial loading if an error occurs.
 ===============================================================================
 */
-
+USE DataWarehouse;
+GO
 CREATE OR ALTER PROCEDURE bronze.load_bronze
 AS
 BEGIN
